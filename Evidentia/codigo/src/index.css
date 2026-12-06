@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+:root { color-scheme: light; }
+body { @apply bg-white text-slate-800 antialiased; }
+
+@page { size: A4; margin: 18mm; }
+@media print {
+  :root { color-scheme: light; }
+  body { background: #fff; }
+}
